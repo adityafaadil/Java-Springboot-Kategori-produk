@@ -193,7 +193,3 @@ Semua endpoint mengembalikan format standar:
 ```
 
 ---
-
-## 👨‍💻 Author
-
-Dibuat dengan ❤️ menggunakan Spring Boot
